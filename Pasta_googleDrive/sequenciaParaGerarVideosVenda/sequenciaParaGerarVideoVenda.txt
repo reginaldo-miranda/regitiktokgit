@@ -1,0 +1,42 @@
+PASSO 1: ESCOLHA DO PRODUTO
+
+- Escolher o produto e colocar na vitrine
+- Tirar prints do produto e colocar no chat
+- Dar o seguinte comando no chat:
+chat, faça a descrição completa e detalhada desse produto
+
+PASSO 2: IMAGEM DA INFLUENCER
+
+- Acessar https://labs.google/fx // wisky ia
+- Adicionar Foto do Produto no assunto // recortar a foto para acertar  // criar o personagem
+ - Clicar em Ocultar Imagem
+ - Uma Creator UGC Morena Realista Divulgando esse Produto no ( Local)  // o que eu quero escrever para gera a imagem
+ - baixar a imagem feita pelo wisky
+
+PASSO 2: GERANDO O PROMPT DAS CENAS NO CHATGPT
+
+
+- Dar o seguinte comando:
+
+ chat vamos fazer o comercial de 3 cenas da influencer divulgando esse produto....na cena 1 vamos fazer um gancho caprichado para prender a pessoa no video....na cena 2 as especificações técnicas do produto....na cena 3 um CTA bem caprichado para converter muita venda pedir para clicar no carrinho laranja..me de 3 modelos com as 3 cenas como nesse exemplo Cena 1: Esse conjunto fitness chama atenção já no primeiro olhar. Design moderno, recortes que valorizam o corpo e tecido que veste firme sem apertar. Cena 2: Cintura alta que modela, top com sustentação real e legging que acompanha cada movimento no treino, corrida ou no dia a dia. Cena 3 (CTA): E o melhor: preço promocional por tempo limitado. Aproveita agora antes que acabe e garante o seu com frete grátis! Criar 9 roteiros em primeira pessoa , partindo sempre de problemas e dando a solução.
+
+
+PASSO 3: MONTAR AS CENAS 
+
+- CHAT Montar as cenas dentro do chat // buscar a imagem e a descricao  
+- GROK Baixar as imagens da influencer e ir no Grok
+
+
+prompt universal
+
+
+{
+  "prompt": "Use the exact same visual composition, environment, outfit, lighting, pose, camera angle, facial expression, and background as the previously generated image of Isis. Do not modify or reinterpret any visual element — the result must be pixel-identical to the original. Keep Isis in the exact same outfit, same lighting tone, same hair shape, same facial proportions, same environment, and same framing. The only thing that changes is her spoken line. She keeps the same confident and friendly influencer-style expression while speaking naturally in Portuguese (Brazil) with the following updated line: “AQUI VOCÊ COLOCA A NOVA FALA”. The output must preserve every detail from the original image — no wardrobe changes, no new reflections, no altered colors,
+  no different angles, no new objects, and no environment modifications of any kind.",
+  "size": "1024x1792",
+  "n": 1
+}
+
+
+
+Juntar as cenas e montar o Vídeo... // COLOCAR O VIDEO DO PRODUTO SOBREPOSIÇÃO // COLOCAR GANCHO ESCRITO

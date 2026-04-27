@@ -1,0 +1,23 @@
+video_style: ultra-realista, cinematográfico, 9:16, tom quente, estética rural brasileira
+
+subject: mulher jovem da roça, cerca de 25 anos, pele clara ou morena suave, cabelos longos (castanhos ou loiros), chapéu de palha bem característico, expressão sedutora leve porém natural, olhar calmo
+
+setting: varanda de madeira em sítio ou fazenda, luz dourada do fim da tarde (golden hour), fundo desfocado com árvores, galinheiro ou cerca de madeira
+
+clothing: vestido simples estilo roça, cores neutras ou claras, tecido leve, chapéu de palha
+
+action: ela está encostada na varanda ou segurando o chapéu com uma das mãos, olhando para a câmera com olhar suave e acolhedor
+
+camera: close cinematográfico ou meio-corpo, movimentos suaves de câmera, profundidade de campo leve
+
+lighting: iluminação natural quente, sombras suaves, brilho sutil no rosto
+
+audio: movimentos labiais sincronizados, voz feminina brasileira natural
+
+speech: "Oi meu coroa,to triste as pessoas passam nos meus vídeos e não clicam no maiszinho embaixo da minha foto pra me seguir e mandar mensagem"
+
+restrictions: sem legendas, sem texto, sem marca d’água
+
+mood: romântico rural, aconchegante, simples e autêntico
+
+quality: 4K, textura de pele realista, cores ricas, nitidez alta
