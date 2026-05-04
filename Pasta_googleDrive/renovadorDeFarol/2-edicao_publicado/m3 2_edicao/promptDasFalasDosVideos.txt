@@ -1,0 +1,5 @@
+{
+  "prompt": "Use the exact same visual composition, environment, outfit, lighting, pose, camera angle, facial expression, and background as the previously generated image of Isis. Do not modify or reinterpret any visual element — the result must be pixel-identical to the original. Keep Isis in the exact same outfit, same lighting tone, same hair shape, same facial proportions, same environment, and same framing. The only thing that changes is her spoken line. She keeps the same confident and friendly influencer-style expression while speaking naturally in Portuguese (Brazil) with the following updated line: “AQUI VOCÊ COLOCA A NOVA FALA”. The output must preserve every detail from the original image — no wardrobe changes, no new reflections, no altered colors, no different angles, no new objects, and no environment modifications of any kind.",
+  "size": "1024x1792",
+  "n": 1
+}
